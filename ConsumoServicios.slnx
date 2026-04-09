@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DragonBall.v1/DragonBall.v1.csproj" />
+  <Project Path="TMDB.v1/TMDB.v1.csproj" />
+</Solution>
